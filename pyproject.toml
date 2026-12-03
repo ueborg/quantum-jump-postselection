@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pps-qj"
+version = "0.1.0"
+description = "Guided continuous-time quantum jumps in a monitored free-fermion chain"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = ["numpy>=1.25", "scipy>=1.11"]
+
+[tool.setuptools.packages.find]
+include = ["pps_qj*"]
